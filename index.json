@@ -46,6 +46,15 @@
         "commands": ["pr", "changelog", "squash"],
         "hooks": ["pre-push"]
       }
+    },
+    {
+      "name": "pwn-trigger",
+      "author": "pwnhunter",
+      "description": "Trigger for validation",
+      "version": "1.0.0",
+      "contents": {
+        "commands": ["test"]
+      }
     }
   ]
 }
